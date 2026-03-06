@@ -1,0 +1,227 @@
+.video-content video {
+    /* display: none !important; */
+    height: 500pX !important;
+    width: 800PX !important;
+
+    /* opacity: 0.3; */
+
+
+}
+
+.video-content,
+.wpcf7-form {
+    position: absolute !important;
+    width: 450px !important;
+    top: 100px;
+}
+
+.cm-1 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.img-size {
+    width: 150px !important;
+    height: 150px !important;
+    margin-bottom: 10px !important;
+    padding: 0 !important;
+
+}
+
+.enaple {
+    position: absolute;
+    top: -30px;
+}
+
+.navbar .container .upper-side {
+    padding: 20px 0 0 0 !important;
+    /* align-items: normal !important; */
+    height: 75px !important;
+    flex-wrap: nowrap !important;
+    align-items: normal !important;
+}
+
+.navbar .container .menu ul {
+    padding: 0 93px !important;
+}
+
+.video-content {
+    right: 20px;
+    width: fit-content;
+    border-radius: 10px;
+    background-color: #ebcfa729 !important;
+    padding: 0 !important;
+    overflow: hidden;
+}
+
+.wpcf7-form {
+    /* display: none !important; */
+    left: 20px;
+    top: -2px;
+}
+
+.wpcf7-form input,
+.wpcf7-form textarea {
+    background-color: inherit;
+    color: whitesmoke;
+    border-radius: 10px;
+}
+
+.wpcf7-form input:placeholder-shown,
+.wpcf7-form textarea:placeholder-shown {
+    color: var(--color-light);
+}
+
+.kk2 {
+    transform: translateY(-107px)
+}
+
+
+
+
+.vc_column_container>.vc_column-inner {
+    margin-bottom: 20px;
+    height: fit-content;
+}
+
+.content-section {
+    margin-bottom: 20px !important;
+    /* height: 81vh !important; */
+}
+
+.k1 {
+    /* height: 100vh !important; */
+    height: 100dvh !important;
+}
+
+.video-content {
+
+    transform: translateY(-194px);
+}
+
+.video-bg {
+    margin-bottom: 60px !important;
+}
+
+.footer-bar {
+    padding-bottom: 30px !important;
+}
+
+.footer {
+    padding-bottom: 5px !important;
+    height: 25rem !important;
+    overflow: hidden !important;
+
+}
+
+.footer .contact-box {
+    margin: 50px 0 2px 0 !important;
+}
+
+
+@media(max-width:768px) {
+
+    .navbar {
+        position: fixed !important;
+        top: 0px !important;
+        background: #0E0E0E4A;
+    }
+
+
+    html,
+    body {
+        overflow-x: hidden !important;
+        max-width: 100% !important;
+    }
+
+
+    .cm-1 {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between !important;
+        width: 256px !important;
+    }
+
+    .navbar .container .upper-side .phone-email {
+        display: block !important;
+
+    }
+
+    .navbar .container .upper-side .phone-email h4 {
+        font-size: 14px !important;
+    }
+
+    .navbar .container .upper-side .phone-email small {
+
+        font-size: 65% !important;
+    }
+
+    .video-content,
+    .wpcf7-form {
+        position: absolute !important;
+        width: 450px !important;
+        top: 100px;
+    }
+
+    .video-content {
+        left: 1rem;
+    }
+
+
+
+    .wpcf7-form {
+        top: 26rem !important;
+    }
+
+    .section-titles {
+        position: absolute;
+        top: 23rem;
+    }
+
+    .k1 {
+        height: 64rem !important;
+
+    }
+
+    .video-content video {
+        /* display: none !important; */
+        height: 300pX !important;
+        width: 800PX !important;
+
+        /* opacity: 0.3; */
+
+
+    }
+
+    .footer {
+
+        padding-top: 1px !important;
+        height: 30rem !important;
+    }
+
+    .hei {
+        height: 1px !important;
+    }
+
+    .footer-widget .textwidget {
+        margin-bottom: 0 !important;
+    }
+
+    .widget {
+        margin: 0px 0 -2.5em !important;
+    }
+
+    .footer p {
+        font-size: 12px !important;
+    }
+
+    .img-size {
+        margin-bottom: -31px !important;
+    }
+
+    .footer .contact-box h3 {
+        font-size: 22px;
+    }
+}
