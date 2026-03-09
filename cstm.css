@@ -71,6 +71,8 @@
 .wpcf7-form input:placeholder-shown,
 .wpcf7-form textarea:placeholder-shown {
     color: var(--color-light);
+    width: 90% !important;
+
 }
 
 .kk2 {
@@ -175,7 +177,16 @@
         top: 26rem !important;
     }
 
-    .section-titles {
+    .wpcf7-form input,
+    .wpcf7-form textarea {
+        background-color: inherit;
+        color: whitesmoke;
+        border-radius: 10px !important;
+
+        width: 100%;
+    }
+
+    .kk2 {
         position: absolute;
         top: 23rem;
     }
@@ -224,4 +235,38 @@
     .footer .contact-box h3 {
         font-size: 22px;
     }
+}
+
+@media (min-width:770px) {
+
+    .video-content,
+    .wpcf7-form {
+        position: static !important;
+        width: 450px !important;
+        top: 100px;
+    }
+
+}
+
+@media (max-width:480px) {
+
+    .video-content,
+    .wpcf7-form {
+        position: absolute !important;
+        width: 90% !important;
+        top: 100px;
+    }
+
+    .wpcf7-form input:placeholder-shown,
+    .wpcf7-form textarea:placeholder-shown {
+        color: var(--color-light);
+        width: 99% !important;
+
+    }
+
+
+    .video-content {
+        left: 1rem;
+    }
+
 }
